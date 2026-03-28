@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>50 jQuery Real-World Examples by Scorpio</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Scorpio jQuery 50</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#examples">Examples</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<header id="home" class="bg-primary text-white text-center py-5">
+  <div class="container">
+    <h1><i class="bi bi-code-slash"></i> 50 Real jQuery Examples</h1>
+    <p class="lead">Interactive, understandable, and practical — perfect for Scorpio’s learning and portfolio</p>
+    <a href="#examples" class="btn btn-light btn-lg mt-3">View Examples</a>
+  </div>
+</header>
+
+<!-- Examples Section -->
+<section id="examples" class="container py-5">
+  <h2 class="text-center mb-5"><i class="bi bi-list-check"></i> 50 Practical jQuery Examples</h2>
+
+  <!-- Section 1: Show / Hide / Toggle / Fade / Slide -->
+  <h3 class="mt-5 mb-3">Section 1: Visibility & Effects</h3>
+  <div class="row g-4">
+    <!-- Example 1 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 p-3">
+        <h5><i class="bi bi-eye-slash"></i> Hide / Show</h5>
+        <p id="hideText">Scorpio says: “This text can hide or show”</p>
+        <button id="hideBtn" class="btn btn-danger btn-sm">Hide</button>
+        <button id="showBtn" class="btn btn-success btn-sm">Show</button>
+      </div>
+    </div>
+
+    <!-- Example 2 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 p-3">
+        <h5><i class="bi bi-arrows-angle-expand"></i> Toggle</h5>
+        <p id="toggleText">Scorpio toggles this text!</p>
+        <button id="toggleBtn" class="btn btn-warning btn-sm">Toggle</button>
+      </div>
+    </div>
+
+    <!-- Example 3 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 p-3">
+        <h5><i class="bi bi-pencil-square"></i> Change Text</h5>
+        <p id="textChange">Original Scorpio Text</p>
+        <button id="changeTextBtn" class="btn btn-info btn-sm">Change Text</button>
+      </div>
+    </div>
+
+    <!-- Example 4 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 p-3">
+        <h5><i class="bi bi-palette"></i> Change CSS</h5>
+        <p id="cssChange">I will turn red, Scorpio!</p>
+        <button id="cssBtn" class="btn btn-primary btn-sm">Change Color</button>
+      </div>
+    </div>
+
+    <!-- Example 5 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 p-3">
+        <h5><i class="bi bi-plus-circle"></i> Add Class</h5>
+        <p id="addClassText">No highlight yet.</p>
+        <button id="addClassBtn" class="btn btn-success btn-sm">Add Highlight</button>
+      </div>
+    </div>
+
+    <!-- Example 6 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 p-3">
+        <h5><i class="bi bi-dash-circle"></i> Remove Class</h5>
+        <p id="removeClassText" class="text-danger">I have class now</p>
+        <button id="removeClassBtn" class="btn btn-danger btn-sm">Remove Class</button>
+      </div>
+    </div>
+
+    <!-- Example 7 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 p-3">
+        <h5><i class="bi bi-lightning-fill"></i> Fade In</h5>
+        <p id="fadeInText" style="display:none;">Scorpio faded me in!</p>
+        <button id="fadeInBtn" class="btn btn-primary btn-sm">Fade In</button>
+      </div>
+    </div>
+
+    <!-- Example 8 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 p-3">
+        <h5><i class="bi bi-cloud-sun-fill"></i> Fade Out</h5>
+        <p id="fadeOutText">Fade me out, Scorpio!</p>
+        <button id="fadeOutBtn" class="btn btn-warning btn-sm">Fade Out</button>
+      </div>
+    </div>
+
+    <!-- Example 9 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 p-3">
+        <h5><i class="bi bi-arrow-up-square"></i> Slide Up</h5>
+        <p id="slideUpText">Slide me up!</p>
+        <button id="slideUpBtn" class="btn btn-danger btn-sm">Slide Up</button>
+      </div>
+    </div>
+
+    <!-- Example 10 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 p-3">
+        <h5><i class="bi bi-arrow-down-square"></i> Slide Down</h5>
+        <p id="slideDownText" style="display:none;">Slide me down!</p>
+        <button id="slideDownBtn" class="btn btn-success btn-sm">Slide Down</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Section 2-5: Continue similar layout with cards, headers, and buttons for each real example -->
+  <!-- Examples 11-50 will be in similar card grid sections with headings -->
+  
+</section>
+
+<!-- Contact Form -->
+<section id="contact" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center mb-4"><i class="bi bi-envelope"></i> Contact Scorpio</h2>
+    <form id="contactForm" class="mx-auto" style="max-width:600px;">
+      <div class="mb-3">
+        <label for="name" class="form-label">Name</label>
+        <input type="text" id="name" class="form-control" placeholder="Scorpio" required>
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" id="email" class="form-control" placeholder="scorpio@example.com" required>
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">Message</label>
+        <textarea id="message" class="form-control" rows="4" placeholder="Your message..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Send Message</button>
+    </form>
+    <p id="formMsg" class="mt-3 text-center"></p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+  &copy; 2026 Scorpio
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
